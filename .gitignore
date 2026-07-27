@@ -1,0 +1,14 @@
+# Environnement / secrets
+.env
+.env.local
+.env.*.local
+
+# Dépendances
+node_modules/
+
+# Build
+dist/
+build/
+
+# Éditeur
+.vscode/
