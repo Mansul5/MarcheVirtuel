@@ -23,7 +23,7 @@ export default function Electronics({ navigate }: ElectronicsProps) {
       {/* Hero */}
       <section className="relative h-72 md:h-96 overflow-hidden">
         <img
-          src="https://images.unsplash.com/photo-1606765962248-7ff407b51667?w=1400&h=500&fit=crop&auto=format"
+          src="https://izdugdkiytklmuzwdqjy.supabase.co/storage/v1/object/public/products/electromenager/frigomaronBois.jpeg"
           alt="Électroménager"
           className="w-full h-full object-cover"
         />

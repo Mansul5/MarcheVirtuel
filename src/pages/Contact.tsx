@@ -27,27 +27,27 @@ export default function Contact() {
             {
               icon: '📞',
               title: 'Téléphone',
-              value: '+225 07 00 00 00 00',
+              value: '+221 77 730 93 46',
               sub: 'Lun-Sam 8h-20h',
-              href: 'tel:+2250700000000',
+              href: 'tel:221777309346',
               color: 'text-blue-600',
               bg: 'bg-blue-50',
             },
             {
               icon: '💬',
               title: 'WhatsApp',
-              value: '+225 07 00 00 00 00',
+              value: '+221 77 730 93 46',
               sub: 'Réponse en moins d\'1h',
-              href: 'https://wa.me/2250700000000',
+              href: 'https://wa.me/221777309346',
               color: 'text-green-600',
               bg: 'bg-green-50',
             },
             {
               icon: '📧',
               title: 'Email',
-              value: 'contact@techluxe.ci',
+              value: 'contact@marchevirtuel.gmail.com',
               sub: 'Réponse sous 24h',
-              href: 'mailto:contact@techluxe.ci',
+              href: 'mailto:contact@marchevirtuel.gmail.com',
               color: 'text-orange-600',
               bg: 'bg-orange-50',
             },
@@ -173,7 +173,7 @@ export default function Contact() {
               <div className="grid grid-cols-2 gap-4 text-sm">
                 <div>
                   <p className="text-gray-400 text-xs font-medium mb-0.5">Adresse</p>
-                  <p className="text-gray-700 font-medium">Plateau, Avenue Chardy<br />Abidjan, Côte d'Ivoire</p>
+                  <p className="text-gray-700 font-medium">Plateau, <br />Dakar, Centre ville</p>
                 </div>
                 <div>
                   <p className="text-gray-400 text-xs font-medium mb-0.5">Horaires</p>
@@ -181,11 +181,11 @@ export default function Contact() {
                 </div>
                 <div>
                   <p className="text-gray-400 text-xs font-medium mb-0.5">Téléphone</p>
-                  <p className="text-gray-700 font-medium">+225 07 00 00 00 00</p>
+                  <p className="text-gray-700 font-medium">+221 77 730 93 46</p>
                 </div>
                 <div>
                   <p className="text-gray-400 text-xs font-medium mb-0.5">Email</p>
-                  <p className="text-gray-700 font-medium">contact@techluxe.ci</p>
+                  <p className="text-gray-700 font-medium">contact@marchevirtuel.gmail.com</p>
                 </div>
               </div>
             </div>
@@ -194,7 +194,7 @@ export default function Contact() {
             <div className="rounded-2xl overflow-hidden bg-gray-200 h-64 relative">
               <img
                 src="https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1?w=700&h=400&fit=crop&auto=format"
-                alt="Localisation TechLuxe"
+                alt="Localisation Marché virtuel "
                 className="w-full h-full object-cover"
               />
               <div className="absolute inset-0 bg-blue-900/50 flex items-center justify-center">

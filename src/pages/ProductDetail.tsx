@@ -162,7 +162,7 @@ const similar = product
             {/* CTAs */}
             <div className="space-y-3">
               <a
-                href={`https://wa.me/2250700000000?text=${whatsappMsg}`}
+                href={`https://wa.me/221777309346?text=${whatsappMsg}`}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex items-center justify-center gap-3 w-full bg-green-500 hover:bg-green-600 text-white font-bold py-4 rounded-2xl text-lg transition-all hover:scale-[1.02] shadow-lg shadow-green-500/30"

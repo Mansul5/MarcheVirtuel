@@ -33,7 +33,7 @@ export default function About({ navigate }: AboutProps) {
         <div className="absolute bottom-0 left-0 right-0 p-8 md:p-16 max-w-7xl mx-auto">
           <span className="text-orange-400 font-bold text-sm uppercase tracking-widest mb-3 block">Notre histoire</span>
           <h1 className="text-4xl md:text-6xl font-black text-white">
-            Plus de cinq ans d'excellence<br /><span className="text-blue-300">technologique</span>
+            3 ans d'excellence<br /><span className="text-blue-300">technologique</span>
           </h1>
         </div>
       </section>

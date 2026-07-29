@@ -82,7 +82,7 @@ async function main() {
       specs: { reference: 'STR-67H', type: 'mini bar' },
       images: {
         create: [
-          { url: 'https://izdugdkiytklmuzwdqjy.supabase.co/storage/v1/object/public/products/electromenager/tinicongelonoir.jpeg' },
+          { url: 'https://izdugdkiytklmuzwdqjy.supabase.co/storage/v1/object/public/products/electromenager/refigerateurouvert.jpeg' },
         ],
       
     },

@@ -98,17 +98,25 @@ export default function Services({ navigate }: ServicesProps) {
           <div className="bg-gray-900 rounded-3xl p-8 md:p-12 text-white grid md:grid-cols-2 gap-8 items-center">
             <div>
               <h2 className="text-3xl font-black mb-4">Zone de couverture</h2>
-              <p className="text-gray-400 mb-6">Nous livrons dans 8 pays d'Afrique de l'Ouest avec nos équipes dédiées.</p>
+              <p className="text-gray-400 mb-6">Nous livrons dans les 14 région du Sénégal avec nos équipes dédiées.</p>
               <div className="grid grid-cols-2 gap-3">
                 {[
-                  '🇨🇮 Côte d\'Ivoire',
-                  '🇸🇳 Sénégal',
-                  '🇲🇱 Mali',
-                  '🇧🇫 Burkina Faso',
-                  '🇬🇭 Ghana',
-                  '🇹🇬 Togo',
-                  '🇧🇯 Bénin',
-                  '🇬🇳 Guinée',
+                  'Dakar',
+                  'Diourbel',
+                  'Fatick',
+                  'Kaffrine',
+                  'Kaolack',
+                  'Kédougou',
+                  'Kolda',
+                  'Louga',
+                  'Matam',
+                  'Saint-louis',
+                  'Sédhiou',
+                  'Tambacounda',
+                  'Thiès',
+                  'Ziguinchor',
+
+
                 ].map((country) => (
                   <div key={country} className="flex items-center gap-2 text-gray-300 text-sm">
                     <svg className="w-3 h-3 text-green-400 shrink-0" fill="currentColor" viewBox="0 0 20 20">
@@ -123,7 +131,7 @@ export default function Services({ navigate }: ServicesProps) {
               <div className="text-8xl mb-4">🌍</div>
               <p className="text-gray-400 text-sm">Contactez-nous pour les tarifs de livraison selon votre pays</p>
               <a
-                href="https://wa.me/2250700000000"
+                href="https://wa.me/221777309346"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="mt-4 inline-flex items-center gap-2 bg-green-500 hover:bg-green-600 text-white font-bold px-6 py-3 rounded-2xl transition-colors"

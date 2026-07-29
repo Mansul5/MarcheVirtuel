@@ -112,7 +112,7 @@ useEffect(() => {
           <div className="flex items-center gap-3 text-white">
             <span className="text-2xl">🎁</span>
             <div>
-              <span className="font-bold text-lg">Soldes d'été · Jusqu'à -40% sur une sélection</span>
+              <span className="font-bold text-lg">Soldes de Magal · Jusqu'à -40% sur une sélection</span>
               <span className="hidden md:inline text-white/80 ml-2 text-sm"> · Offre valable jusqu'au 31 août 2026</span>
             </div>
           </div>
@@ -141,7 +141,7 @@ useEffect(() => {
               onClick={() => navigate('electronics')}
             >
               <img
-                src="https://images.unsplash.com/photo-1606765962248-7ff407b51667?w=800&h=500&fit=crop&auto=format"
+                src="https://izdugdkiytklmuzwdqjy.supabase.co/storage/v1/object/public/products/electromenager/frigomaronBois.jpeg"
                 alt="Électronique"
                 className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
               />
@@ -150,7 +150,7 @@ useEffect(() => {
                 <div className="bg-blue-600 text-white text-xs font-bold px-3 py-1 rounded-full mb-2 inline-block">Électronique</div>
                 <h3 className="text-white text-2xl font-black">frigos, cuisinières <br />& bien plus</h3>
                 <span className="text-white/80 text-sm mt-1 flex items-center gap-1">
-                  10+ produits <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" /></svg>
+                  5+ produits <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" /></svg>
                 </span>
               </div>
             </div>
@@ -239,7 +239,7 @@ useEffect(() => {
               {
                 icon: '🚚',
                 title: 'Livraison Express',
-                desc: 'Livraison en 24-48h à Abidjan et dans les villes principales d\'Afrique de l\'Ouest.',
+                desc: 'Livraison en 24-48h au Sénégal et dans les régions principales.',
               },
               {
                 icon: '💳',
@@ -269,15 +269,15 @@ useEffect(() => {
             {/* Electronics promo */}
             <div className="relative rounded-3xl overflow-hidden h-64 cursor-pointer group" onClick={() => navigate('electronics')}>
               <img
-                src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=700&h=400&fit=crop&auto=format"
-                alt="Smartphones"
+                src="https://izdugdkiytklmuzwdqjy.supabase.co/storage/v1/object/public/products/electromenager/popecorne.jpeg"
+                alt="machine pop corn "
                 className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
               />
               <div className="absolute inset-0 bg-gradient-to-r from-blue-900/90 to-blue-900/30" />
               <div className="absolute inset-0 p-8 flex flex-col justify-center">
                 <span className="text-orange-400 font-bold text-xs uppercase tracking-widest mb-2">Nouveautés</span>
-                <h3 className="text-white text-3xl font-black mb-1">Smartphones<br />2024</h3>
-                <p className="text-white/70 text-sm mb-4">iPhone 15, Galaxy S24 & plus</p>
+                <h3 className="text-white text-3xl font-black mb-1">Machine pope corn<br />2026</h3>
+                <p className="text-white/70 text-sm mb-4">pour tout vos besoin en terme de taille & plus</p>
                 <span className="text-white font-semibold text-sm flex items-center gap-1">
                   Découvrir <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" /></svg>
                 </span>
@@ -295,7 +295,7 @@ useEffect(() => {
               <div className="absolute inset-0 p-8 flex flex-col justify-center">
                 <span className="text-orange-400 font-bold text-xs uppercase tracking-widest mb-2">Sommeil de luxe</span>
                 <h3 className="text-white text-3xl font-black mb-1">Matelas &<br />Literie</h3>
-                <p className="text-white/70 text-sm mb-4">Jusqu'à -30% ce mois</p>
+                <p className="text-white/70 text-sm mb-4">Jusqu'à -30% à venir </p>
                 <span className="text-white font-semibold text-sm flex items-center gap-1">
                   Voir la collection <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" /></svg>
                 </span>
