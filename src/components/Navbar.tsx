@@ -52,11 +52,11 @@ export default function Navbar({ currentPage, navigate }: NavbarProps) {
             onClick={() => handleNav('home')}
             className="flex items-center gap-2 shrink-0"
           >
-            <div className="w-8 h-8 bg-blue-600 rounded-lg flex items-center justify-center">
-              <svg className="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M13 10V3L4 14h7v7l9-11h-7z" />
-              </svg>
-            </div>
+            <img
+          src="https://izdugdkiytklmuzwdqjy.supabase.co/storage/v1/object/sign/logo/WhatsApp%20Image%202026-07-26%20at%2020.47.43.jpeg?token=eyJraWQiOiJzdG9yYWdlLXVybC1zaWduaW5nLWtleV8xMGE5NjRjNC1mMDMxLTQ2MzMtOGVkZC05ODY4ZDE1ZGFiYjEiLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJsb2dvL1doYXRzQXBwIEltYWdlIDIwMjYtMDctMjYgYXQgMjAuNDcuNDMuanBlZyIsInNjb3BlIjoiZG93bmxvYWQiLCJpYXQiOjE3ODUxNzQ4NDksImV4cCI6MjEwMDUzNDg0OX0.UDblunfzAuhH2fJGkyxPt-2lywKf5owxpxiKgM-lby0"
+          alt="Logo"
+          className="w-8 h-8 object-contain rounded-lg"
+/>
             <span className="text-xl font-black text-gray-900">
               Marché<span className="text-blue-600">Virtuel</span>
             </span>
@@ -108,7 +108,7 @@ export default function Navbar({ currentPage, navigate }: NavbarProps) {
 
             {/* WhatsApp CTA */}
             <a
-              href="https://wa.me/2250700000000"
+              href="https://wa.me/221777309346"
               target="_blank"
               rel="noopener noreferrer"
               className="hidden md:flex items-center gap-2 bg-green-500 hover:bg-green-600 text-white text-sm font-semibold px-4 py-2 rounded-full transition-colors"

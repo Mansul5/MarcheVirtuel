@@ -44,12 +44,12 @@ useEffect(() => {
       <section className="relative min-h-screen flex items-center overflow-hidden">
         <div className="absolute inset-0">
           <img
-            src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=1600&h=900&fit=crop&auto=format"
+            src="https://izdugdkiytklmuzwdqjy.supabase.co/storage/v1/object/sign/logo/WhatsApp%20Image%202026-07-26%20at%2020.47.43.jpeg?token=eyJraWQiOiJzdG9yYWdlLXVybC1zaWduaW5nLWtleV8xMGE5NjRjNC1mMDMxLTQ2MzMtOGVkZC05ODY4ZDE1ZGFiYjEiLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJsb2dvL1doYXRzQXBwIEltYWdlIDIwMjYtMDctMjYgYXQgMjAuNDcuNDMuanBlZyIsInNjb3BlIjoiZG93bmxvYWQiLCJpYXQiOjE3ODUxNzQ4NDksImV4cCI6MjEwMDUzNDg0OX0.UDblunfzAuhH2fJGkyxPt-2lywKf5owxpxiKgM-lby0"
             alt="Marchevirtuel showroom"
             className="w-full h-full object-cover"
           />
           <div className="absolute inset-0 hero-gradient opacity-90" />
-          <div className="absolute inset-0 bg-gradient-to-r from-blue-900/60 to-transparent" />
+          <div className="absolute inset-0 bg-gradient-to-r from-black/60 to-transparent" />
         </div>
 
         {/* Animated shapes */}
@@ -68,7 +68,7 @@ useEffect(() => {
               à votre portée
             </h1>
             <p className="text-white/80 text-lg md:text-xl mb-10 leading-relaxed">
-              Smartphones, ordinateurs, téléviseurs, électroménager et matelas premium. Qualité garantie, livraison rapide dans toute l'Afrique de l'Ouest.
+              électroménager et matelas premium. Qualité garantie, livraison rapide dans tout le Sénégal .
             </p>
             <div className="flex flex-col sm:flex-row gap-4">
               <button

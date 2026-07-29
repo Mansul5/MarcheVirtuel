@@ -708,6 +708,6 @@ export const services = [
 export const stats = [
   { value: '15 000+', label: 'Clients satisfaits' },
   { value: '500+', label: 'Produits en stock' },
-  { value: '8', label: 'Pays couverts' },
+  { value: '14', label: 'régions du Sénégal' },
   { value: '24/7', label: 'Support disponible' },
 ]
