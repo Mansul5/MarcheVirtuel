@@ -50,12 +50,14 @@ function TimeBox({ val, label }: { val: number; label: string }) {
 
   const [products, setProducts] = useState<Product[]>([])
 
-  useEffect(() => {
-    fetch('http://localhost:3001/api/products')
-      .then((res) => res.json())
-      .then(setProducts)
-      .catch((err) => console.error('Erreur chargement produits:', err))
-  }, [])
+ useEffect(() => {
+  const API_URL = import.meta.env.VITE_API_URL || 'http://localhost:3001';
+
+  fetch(`${API_URL}/api/products`)
+    .then((res) => res.json())
+    .then(setProducts)
+    .catch((err) => console.error('Erreur chargement produits:', err));
+}, []);
 
   const promoProducts = products.filter((p) => !!p.originalPrice)
   const featuredDeal = promoProducts[0]

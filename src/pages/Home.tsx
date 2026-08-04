@@ -31,12 +31,16 @@ export default function Home({ navigate }: HomeProps) {
   // const popularProducts = products.slice(0, 8)
 const [popularProducts, setPopularProducts] = useState<Product[]>([])
 
+
 useEffect(() => {
-  fetch('http://localhost:3001/api/products')
+  // Lit la variable d'environnement sur Render, ou retombe sur localhost en local
+  const API_URL = import.meta.env.VITE_API_URL || 'http://localhost:3001';
+
+  fetch(`${API_URL}/api/products`)
     .then((res) => res.json())
     .then((data) => setPopularProducts(data.slice(0, 8)))
-    .catch((err) => console.error('Erreur chargement produits:', err))
-}, [])
+    .catch((err) => console.error('Erreur chargement produits:', err));
+}, []);
 
   return (
     <div>

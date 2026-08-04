@@ -76,8 +76,9 @@ export default function About({ navigate }: AboutProps) {
               </div>
             </div>
           </div>
+          
           <div className="grid grid-cols-2 gap-4">
-            <div className="rounded-2xl overflow-hidden h-56 col-span-2">
+           <div className="rounded-2xl overflow-hidden h-56 col-span-2">
               <img
                 src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=700&h=350&fit=crop&auto=format"
                 alt="Notre équipe"
@@ -98,7 +99,8 @@ export default function About({ navigate }: AboutProps) {
                 className="w-full h-full object-cover"
               />
             </div>
-          </div>
+         
+        </div>
         </div>
       </section>
 

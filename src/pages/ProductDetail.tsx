@@ -38,11 +38,13 @@ const [activeImage, setActiveImage] = useState(0)
 const [activeTab, setActiveTab] = useState<'desc' | 'specs'>('desc')
 
 useEffect(() => {
-  fetch('http://localhost:3001/api/products')
+  const API_URL = import.meta.env.VITE_API_URL || 'http://localhost:3001';
+
+  fetch(`${API_URL}/api/products`)
     .then((res) => res.json())
     .then(setAllProducts)
-    .catch((err) => console.error('Erreur chargement produits:', err))
-}, [])
+    .catch((err) => console.error('Erreur chargement produits:', err));
+}, []);
 
 const product = allProducts.find((p) => p.id === productId) || allProducts[0]
 
